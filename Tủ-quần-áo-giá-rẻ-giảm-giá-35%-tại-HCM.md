@@ -27,6 +27,4 @@ Nội Thất Kim Minh tự hào là đơn vị chuyên sản xuất và cung c�
 
 Một số mẫu tủ quần áo giá rẻ đẹp năm 2018 được nhiều khách hàng ưa chuộng : 
 
-![Tủ quần áo thiết kế mới lạ](https://noithatkimminh.vn/upload/sanpham/thumbs/tu-quan-go-soi-nga-1m6-thiet-ke-moi-la-2299-1.jpg)
-
-![Tủ quần áo gỗ sồi Nga cao cấp](https://noithatkimminh.vn/upload/sanpham/thumbs/tu-quan-go-soi-nga-1m4-den-soi-dang-cap-2300-1.jpg)
+![Tủ quần áo giá rẻ tại HCM](https://noithatkimminh.vn/upload/images/tu-quan-ao-go-soi-nga-1m4-den-soi-dang-cap.jpg)
