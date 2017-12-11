@@ -18,7 +18,7 @@ Sau đây chúng tôi xin giới thiệu qua 2 dòng sản phẩm chính của c
 * Màu sắc của tủ quần áo gỗ tự nhiên chủ yếu là các màu tự nhiên của từng loại gỗ hoặc màu nâu cánh gián đen, màu cánh gián đỏ, quan trọng nhất tủ quần áo gỗ tự nhiên tùy từng loại gỗ mà có các vân gỗ tự nhiên đẹp mắt và sang trọng.
 * Mỗi chiếc tủ quần áo đều có những sản phẩm khác đồng bộ về chất liệu và màu sắc như giường ngủ, tù đầu giường, bàn trang điểm.
 
-Nội Thất Kim Minh tự hào là đơn vị chuyên sản xuất và cung cấp [Tủ quần áo giá rẻ chất lượng tại Tphcm](https://noithatkimminh.vn/tu-quan-ao). Lý do vì sao vậy? Và đây chính là những lý do để bạn chọn mua tủ quần áo tại Kim Minh 👍 
+Nội Thất Kim Minh tự hào là đơn vị chuyên sản xuất và cung cấp [**Tủ quần áo giá rẻ chất lượng tại Tphcm**](https://noithatkimminh.vn/tu-quan-ao). Lý do vì sao vậy? Và đây chính là những lý do để bạn chọn mua tủ quần áo tại Kim Minh 👍 
 
 * Chất liệu gỗ nhập khẩu từ Đức nên cho bạn độ bền vượt trội.
 * Mẫu mã đa dạng, kiểu thiết kế hiện đại sang trọng phù hợp với mọi không gian nội thất
