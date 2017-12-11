@@ -28,3 +28,21 @@ Nội Thất Kim Minh tự hào là đơn vị chuyên sản xuất và cung c�
 Một số mẫu tủ quần áo giá rẻ đẹp năm 2018 được nhiều khách hàng ưa chuộng : 
 
 ![Tủ quần áo giá rẻ tại HCM](https://noithatkimminh.vn/upload/images/tu-quan-ao-go-soi-nga-1m4-den-soi-dang-cap.jpg)
+
+![Tủ quần áo giá rẻ tphcm](https://noithatkimminh.vn/upload/images/tu-quan-ao-go-soi-nga-7.jpg)
+
+![](https://noithatkimminh.vn/upload/images/tu-quan-ao-go-soi-nga-1m-da-nang.jpg)
+
+![](https://noithatkimminh.vn/upload/images/tu-quan-ao-go-soi-nga-1m6-thiet-ke-tien-dung.jpg)
+
+![](https://noithatkimminh.vn/upload/images/tu-quan-ao-go-soi-nga-1m6-son-trang.jpg)
+
+![](https://noithatkimminh.vn/upload/images/tu-quan-ao-cua-lua-2-canh-go-soi.jpg)
+
+![](https://noithatkimminh.vn/upload/images/T%E1%BB%A7-%C3%81o-C%E1%BB%ADa-L%C3%B9a-G%E1%BB%97-Xoan-%C4%90%C3%A0o-Tay-N%E1%BA%AFm-%C3%82m-TACL035-1.jpg)
+
+![](https://noithatkimminh.vn/upload/images/Tu-quan-ao-go-cong-nghiep-hien-dai-2.jpg)
+
+![](https://noithatkimminh.vn/upload/images/T%E1%BB%A7-Qu%E1%BA%A7n-%C3%81o-MDF-1_2m-TACN561.jpg)
+
+![](https://noithatkimminh.vn/upload/images/T%E1%BB%A7-Qu%E1%BA%A7n-%C3%81o-MDF-1_2m-TACN563.jpg)
